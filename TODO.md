@@ -15,3 +15,6 @@ Context 线程安全修改
 
 ——
 BlockingConsumer 支持多个用一个线程
+
+——
+RingBufferConsumer update 修改
