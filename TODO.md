@@ -10,5 +10,8 @@
 ——
 Context 线程安全修改
 
-__
+——
 把非必须的第三方库依赖移动到 util 里
+
+——
+BlockingConsumer 支持多个用一个线程
