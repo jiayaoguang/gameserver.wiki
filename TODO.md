@@ -18,3 +18,5 @@ BlockingConsumer 支持多个用一个线程
 
 ——
 RingBufferConsumer update 修改
+——
+response.getChannel().remoteAddress() 判空
