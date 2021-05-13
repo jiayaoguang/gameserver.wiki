@@ -24,3 +24,6 @@ response.getChannel().remoteAddress() 判空
 
 ——
 ConsumerHandler 移除 逻辑移动到 Consumer
+
+——
+Credentials 认证 以及 DB 模块
