@@ -21,3 +21,6 @@ RingBufferConsumer update 修改
 
 ——
 response.getChannel().remoteAddress() 判空
+
+——
+ConsumerHandler 移除 逻辑移动到 Consumer
