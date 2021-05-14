@@ -27,3 +27,6 @@ ConsumerHandler 移除 逻辑移动到 Consumer
 
 ——
 Credentials 认证 以及 DB 模块
+
+——
+doEvent 方法修改
