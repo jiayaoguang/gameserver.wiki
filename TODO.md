@@ -5,3 +5,7 @@
 --queue 部分 offer 改用 add 方法
 
 --queue 默认改为 ringbuff
+
+-- 反射获取值跟赋值方法修改为用unsafe 获取 ：
+Unsafe unsafe = initUnsafe();
+unsafe.getLong(obj , offset)
