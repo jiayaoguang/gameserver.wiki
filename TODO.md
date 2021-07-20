@@ -9,3 +9,5 @@
 -- 反射获取值跟赋值方法修改为用unsafe 获取 ：
 Unsafe unsafe = initUnsafe();
 unsafe.getLong(obj , offset)
+
+-- Consumer 添加 MpscUnboundedArrayQueue 支持
