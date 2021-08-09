@@ -11,3 +11,5 @@ Unsafe unsafe = initUnsafe();
 unsafe.getLong(obj , offset)
 
 -- Consumer 添加 MpscUnboundedArrayQueue 支持
+
+-- 添加不重启更新功能
